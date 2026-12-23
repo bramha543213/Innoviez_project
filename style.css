@@ -80,3 +80,49 @@ main section img {
     border-radius: 5px;
     text-decoration: none;
 }
+
+
+/* Total Purchase Card */
+.total-purchase-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Card Body */
+.total-purchase-card .card-body {
+    background-color: #EAF6FC;
+    border: 1px solid #B9DCEB;
+    border-radius: 15px;
+    padding: 25px;
+    color: #168ED0;
+}
+
+/* Shopping Icon */
+.total-purchase-card .icon {
+    font-size: 45px;
+    color: #087BC1;
+    margin-bottom: 15px;
+}
+
+/* Card Title */
+.total-purchase-card .card-title {
+    color: #168ED0;
+    font-weight: bold;
+}
+
+/* Purchase Amount */
+.total-purchase-card .purchase-amount {
+    color: #087BC1;
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Growth Percentage */
+.total-purchase-card .purchase-growth {
+    color: #087BC1;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
