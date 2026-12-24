@@ -88,12 +88,22 @@ main section img {
     border-radius: 15px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
      cursor: pointer;
-    transition: all 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
-   
+   transition: transform 0.4s ease-in-out,
+                box-shadow 0.4s ease-in-out;
+
 }
-.total-purchase-card :hover {
+.total-purchase-card:hover {
     transform: scale(1.05);
     box-shadow: 0 10px 25px rgba(8, 123, 193, 0.20);
+}
+/* Icon Separate Hover Effect */
+.total-purchase-card .icon {
+    display: inline-block;
+    transition: transform 0.3s ease-in-out;
+}
+
+.total-purchase-card:hover .icon {
+    transform: translateY(-8px) scale(1.15);
 }
 
 /* Card Body */
@@ -132,4 +142,40 @@ main section img {
     font-size: 18px;
     font-weight: bold;
     margin-bottom: 0;
+}
+
+/* Approved Card */
+.approved-card .card-body {
+    background-color: #E8F8F0;
+    border: 1px solid #B7E4CC;
+    color: #16A36A;
+}
+
+/* Approved Icon */
+.approved-card .icon {
+    color: #16A36A;
+}
+
+/* Approved Title */
+.approved-card .card-title {
+    color: #16A36A;
+}
+
+/* Approved Amount */
+.approved-card .purchase-amount {
+    color: #16A36A;
+}
+
+/* Approved Growth */
+.approved-card .purchase-growth {
+    color: #16A36A;
+}
+
+/* Hover Effect */
+
+.card-container {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
 }
