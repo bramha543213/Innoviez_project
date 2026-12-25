@@ -82,96 +82,10 @@ main section img {
 }
 
 
-/* Total Purchase Card */
-.total-purchase-card {
-    border: none;
-    border-radius: 15px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
-     cursor: pointer;
-   transition: transform 0.4s ease-in-out,
-                box-shadow 0.4s ease-in-out;
 
-}
-.total-purchase-card:hover {
-    transform: scale(1.05);
-    box-shadow: 0 10px 25px rgba(8, 123, 193, 0.20);
-}
-/* Icon Separate Hover Effect */
-.total-purchase-card .icon {
-    display: inline-block;
-    transition: transform 0.3s ease-in-out;
-}
-
-.total-purchase-card:hover .icon {
-    transform: translateY(-8px) scale(1.15);
-}
-
-/* Card Body */
-.total-purchase-card .card-body {
-    background-color: #EAF6FC;
-    border: 1px solid #B9DCEB;
-    border-radius: 15px;
-    padding: 25px;
-    color: #168ED0;
-}
-
-/* Shopping Icon */
-.total-purchase-card .icon {
-    font-size: 45px;
-    color: #087BC1;
-    margin-bottom: 15px;
-}
-
-/* Card Title */
-.total-purchase-card .card-title {
-    color: #168ED0;
-    font-weight: bold;
-}
-
-/* Purchase Amount */
-.total-purchase-card .purchase-amount {
-    color: #087BC1;
-    font-size: 32px;
-    font-weight: bold;
-    margin-top: 15px;
-}
-
-/* Growth Percentage */
-.total-purchase-card .purchase-growth {
-    color: #087BC1;
-    font-size: 18px;
-    font-weight: bold;
-    margin-bottom: 0;
-}
-
-/* Approved Card */
-.approved-card .card-body {
-    background-color: #E8F8F0;
-    border: 1px solid #B7E4CC;
-    color: #16A36A;
-}
-
-/* Approved Icon */
-.approved-card .icon {
-    color: #16A36A;
-}
-
-/* Approved Title */
-.approved-card .card-title {
-    color: #16A36A;
-}
-
-/* Approved Amount */
-.approved-card .purchase-amount {
-    color: #16A36A;
-}
-
-/* Approved Growth */
-.approved-card .purchase-growth {
-    color: #16A36A;
-}
-
-/* Hover Effect */
+/* =========================
+   CARD CONTAINER
+========================= */
 
 .card-container {
     display: flex;
@@ -179,3 +93,206 @@ main section img {
     gap: 30px;
     align-items: center;
 }
+
+
+/* =========================
+   COMMON CARD
+========================= */
+
+.card {
+    width: 220px;
+    min-height: 180px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.4s ease-in-out,
+                box-shadow 0.4s ease-in-out;
+}
+
+
+/* Common Hover */
+.card:hover {
+    transform: scale(1.05);
+}
+
+
+/* Common Icon */
+.card .icon {
+    display: inline-block;
+    font-size: 30px;
+    margin-bottom: 12px;
+
+    transition: transform 0.3s ease-in-out;
+}
+
+
+/* Icon Hover */
+.card:hover .icon {
+    transform: translateY(-8px) scale(1.15);
+}
+
+
+/* Card Body */
+.card .card-body {
+    border-radius: 15px;
+    padding: 20px 10px;
+}
+
+
+/* Card Title */
+.card .card-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+/* Purchase Amount */
+.card .purchase-amount {
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* Growth */
+.card .purchase-growth {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   TOTAL PURCHASE CARD
+========================= */
+
+.total-purchase-card .card-body {
+    background-color: #EAF6FC;
+    border: 1px solid #B9DCEB;
+}
+
+.total-purchase-card .icon {
+    color: #FFFFFF;
+    background-color: #087BC1;
+    padding: 12px;
+    border-radius: 50%;
+}
+
+.total-purchase-card .card-title,
+.total-purchase-card .purchase-amount,
+.total-purchase-card .purchase-growth {
+    color: #087BC1;
+}
+
+.total-purchase-card:hover {
+    box-shadow: 0 10px 25px rgba(8, 123, 193, 0.20);
+}
+
+
+/* =========================
+   APPROVED CARD
+========================= */
+
+.approved-card .card-body {
+    background-color: #E8F8F0;
+    border: 1px solid #B7E4CC;
+}
+
+.approved-card .icon {
+    color: #FFFFFF;
+    background-color: #16A36A;
+    padding: 12px;
+    border-radius: 50%;
+}
+
+.approved-card .card-title,
+.approved-card .purchase-amount,
+.approved-card .purchase-growth {
+    color: #16A36A;
+}
+
+.approved-card:hover {
+    box-shadow: 0 10px 25px rgba(22, 163, 106, 0.20);
+}
+
+
+/* =========================
+   PENDING CARD
+========================= */
+
+.pending-card .card-body {
+    background-color: #FFF3DF;
+    border: 1px solid #FDE0A8;
+}
+
+.pending-card .icon {
+    color: #FFFFFF;
+    background-color: #F28C00;
+    padding: 12px;
+    border-radius: 50%;
+}
+
+.pending-card .card-title {
+    color: #D97706;
+}
+
+.pending-card .purchase-amount {
+    color: #101B36;
+}
+
+.pending-card .purchase-growth {
+    color: #DC2626;
+}
+
+.pending-card:hover {
+    box-shadow: 0 10px 25px rgba(217, 119, 6, 0.20);
+}
+
+
+/* =========================
+   SUPPLIERS CARD
+========================= */
+
+.suppliers-card .card-body {
+    background-color: #F0EDFF;
+    border: 1px solid #D6CCFF;
+}
+
+.suppliers-card .icon {
+    color: #FFFFFF;
+    background-color: #7030C5;
+    padding: 12px;
+    border-radius: 50%;
+}
+
+.suppliers-card .card-title {
+    color: #7030C5;
+}
+
+.suppliers-card .purchase-amount,
+.suppliers-card .purchase-growth {
+    color: #4930A5;
+}
+
+.suppliers-card:hover {
+    box-shadow: 0 10px 25px rgba(112, 48, 197, 0.20);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .card-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+
